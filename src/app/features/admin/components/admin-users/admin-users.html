@@ -1,0 +1,2 @@
+<h1 class="font-serif text-4xl mb-4">Utilisateurs <span class="text-slate-400 text-2xl">({{ users().length }})</span></h1>
+<app-user-list [users]="users()" (selected)="open($event)" (deleted)="remove($event)" />

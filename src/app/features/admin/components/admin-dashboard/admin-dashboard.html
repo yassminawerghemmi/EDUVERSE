@@ -1,0 +1,18 @@
+<h1 class="font-serif text-4xl mb-4">Tableau de bord</h1>
+@if (stats(); as s) {
+  <div class="grid sm:grid-cols-3 gap-4">
+    <div class="bg-white rounded-2xl border p-5"><div class="text-sm text-slate-500">Sujets</div><div class="text-4xl font-extrabold text-blue-700">{{ s.topics }}</div></div>
+    <div class="bg-white rounded-2xl border p-5"><div class="text-sm text-slate-500">Utilisateurs</div><div class="text-4xl font-extrabold text-emerald-600">{{ s.users }}</div></div>
+    <div class="bg-white rounded-2xl border p-5"><div class="text-sm text-slate-500">Quiz</div><div class="text-4xl font-extrabold text-purple-600">{{ s.quizzes }}</div></div>
+  </div>
+  <div class="bg-white rounded-2xl border p-5 mt-4">
+    <h2 class="font-semibold mb-3">Sujets par domaine</h2>
+    @for (d of s.byDomain; track d.name) {
+      <div class="flex items-center gap-3 mb-2 text-sm">
+        <span class="w-28">{{ d.name }}</span>
+        <div class="flex-1 h-4 rounded-full bg-slate-100 overflow-hidden"><div class="h-full rounded-full" [style.width.%]="(d.count / max(s.byDomain)) * 100" [style.background]="d.color"></div></div>
+        <span class="w-6 text-right font-semibold">{{ d.count }}</span>
+      </div>
+    }
+  </div>
+} @else { <p class="text-slate-500">Chargement…</p> }

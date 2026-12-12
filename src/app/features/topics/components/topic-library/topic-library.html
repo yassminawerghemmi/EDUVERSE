@@ -1,0 +1,14 @@
+<div class="relative px-4">
+  <button type="button" (click)="scroll(-1)" aria-label="Précédent"
+    class="absolute left-1 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white shadow-md border border-slate-200 text-slate-600 text-xl leading-none hover:bg-slate-50 grid place-items-center">‹</button>
+
+  <div #track class="flex gap-4 overflow-x-hidden py-2 px-1 scroll-smooth">
+    @for (t of topics(); track t.id) {
+<div class="w-[320px] h-[120px] shrink-0">        <app-topic-card [topic]="t" [active]="t.id === selectedId()" [search]="search()" (selected)="topicSelected.emit($event)" />
+      </div>
+    } @empty { <p class="text-sm text-slate-500 py-4">Aucun résultat.</p> }
+  </div>
+
+  <button type="button" (click)="scroll(1)" aria-label="Suivant"
+    class="absolute right-1 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white shadow-md border border-slate-200 text-slate-600 text-xl leading-none hover:bg-slate-50 grid place-items-center">›</button>
+</div>

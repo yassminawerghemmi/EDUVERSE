@@ -1,0 +1,15 @@
+<div appHoverZoom (click)="selected.emit(topic())"
+     class="h-full flex items-center gap-4 bg-white rounded-2xl border px-5 cursor-pointer shadow-md"
+     [class]="active() ? 'border-emerald-500' : 'border-transparent'">
+  <div class="w-20 h-20 rounded-full overflow-hidden shrink-0 shadow-inner bg-slate-100 flex items-center justify-center text-3xl">
+    @if (image(); as src) { <img [src]="src" [alt]="topic().title" class="w-full h-full object-cover"> } @else { {{ topic().icon }} }
+  </div>
+  <div class="min-w-0 flex-1">
+    <h3 class="font-serif text-xl leading-tight truncate" appHighlight [text]="topic().title" [term]="search()"></h3>
+    <p class="text-xs text-teal-700 mb-1.5 truncate">{{ topic().category | truncate: 30 }}</p>
+    <app-level-badge [level]="topic().difficulty" />
+  </div>
+  <button type="button" (click)="$event.stopPropagation(); fav.toggle(topic().id)" appTooltip="Ajouter / retirer des favoris" class="text-lg self-start mt-4">
+    {{ fav.has(topic().id) ? '❤️' : '🤍' }}
+  </button>
+</div>

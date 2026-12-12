@@ -1,0 +1,17 @@
+<section class="bg-white rounded-[28px] shadow-[0_10px_40px_rgba(30,64,120,.08)] p-5 h-full flex flex-col border border-white">
+  <h3 class="text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-3">Composants internes ({{ parts().length }})</h3>
+  <ul class="grid gap-1.5 overflow-y-auto content-start">
+    @for (p of parts(); track p.key; let i = $index) {
+      <li (mouseenter)="hovered.emit(i)" (mouseleave)="hovered.emit(-1)" (click)="picked.emit(i)"
+          class="rounded-xl border p-2.5 cursor-pointer flex gap-3 items-start transition"
+          [class]="active() === i ? 'bg-slate-50 border-slate-300 shadow-xs' : 'border-transparent hover:bg-slate-50'">
+        <span class="mt-0.5 w-4 h-4 rounded-full shrink-0 ring-2 ring-white shadow-sm" [style.background]="p.color"></span>
+        <div>
+          <div class="text-sm font-semibold leading-tight">{{ p.name }}</div>
+          @if (active() === i) { <div class="text-xs text-slate-500 mt-1 leading-snug">{{ p.desc }}</div> }
+        </div>
+      </li>
+    }
+  </ul>
+  <p class="text-xs text-slate-400 mt-auto pt-4">Survole un point coloré sur le modèle ou un composant de cette liste.</p>
+</section>

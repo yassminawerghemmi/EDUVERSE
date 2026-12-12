@@ -1,0 +1,17 @@
+<div class="grid gap-4 xl:gap-5 xl:grid-cols-[270px_minmax(0,1fr)_400px] xl:h-[calc(100vh-96px)]">
+  <aside class="xl:overflow-y-auto">
+    @if (selected(); as t) { <app-parts-list [parts]="t.parts" [active]="active()" (hovered)="hover.set($event)" (picked)="pick($event)" /> }
+  </aside>
+
+  <section class="relative h-[680px] xl:h-auto rounded-[28px] bg-linear-to-b from-white to-[#eef3f9] border border-white shadow-[0_10px_40px_rgba(30,64,120,.08)] overflow-hidden">
+    @if (selected(); as t) { <app-topic-viewer [topic]="t" [activePart]="active()" (partHover)="hover.set($event)" (partPick)="pick($event)" /> }
+   <app-topic-library class="absolute bottom-4 inset-x-0"
+  [domains]="domains()" [domainId]="domainId()" [topics]="topics() | filterTopics: search() : difficulty()"
+  [selectedId]="selected()?.id ?? 0" [search]="search()" [(difficulty)]="difficulty"
+  (domainChange)="setDomain($event)" (topicSelected)="select($event)" />
+  </section>
+
+  <aside class="xl:overflow-y-auto">
+    @if (selected(); as t) { <app-topic-detail [topic]="t" /> }
+  </aside>
+</div>

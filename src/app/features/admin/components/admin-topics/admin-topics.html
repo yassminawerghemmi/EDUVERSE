@@ -1,0 +1,44 @@
+<h1 class="font-serif text-4xl mb-4">Gestion des sujets</h1>
+<div class="grid xl:grid-cols-[360px_1fr] gap-5">
+  <form [formGroup]="form" (ngSubmit)="add()" class="bg-white rounded-2xl border p-5 grid gap-3 h-fit">
+    <h2 class="font-semibold">Ajouter un sujet</h2>
+    <div>
+      <input formControlName="title" placeholder="Titre" class="border rounded-lg px-3 py-2 w-full" />
+      @if (form.controls.title.touched && form.controls.title.errors) { <small class="text-red-600">Titre requis (3 caractères min.)</small> }
+    </div>
+    <div class="grid grid-cols-2 gap-2">
+      <select formControlName="domainId" class="border rounded-lg px-2 py-2">@for (d of domains(); track d.id) { <option [ngValue]="d.id">{{ d.name }}</option> }</select>
+      <select formControlName="difficulty" class="border rounded-lg px-2 py-2">@for (l of levels; track l) { <option [value]="l">{{ l | titlecase }}</option> }</select>
+    </div>
+    <div>
+      <input formControlName="category" placeholder="Catégorie" class="border rounded-lg px-3 py-2 w-full" />
+      @if (form.controls.category.touched && form.controls.category.errors) { <small class="text-red-600">Catégorie requise</small> }
+    </div>
+    <div class="grid grid-cols-[1fr_70px] gap-2">
+      <select formControlName="model" class="border rounded-lg px-2 py-2">@for (m of models; track m.v) { <option [value]="m.v">Modèle 3D : {{ m.l }}</option> }</select>
+      <input formControlName="icon" class="border rounded-lg px-2 py-2 text-center" />
+    </div>
+    <div>
+      <textarea formControlName="description" rows="3" placeholder="Description (20 caractères min.)" class="border rounded-lg px-3 py-2 w-full"></textarea>
+      @if (form.controls.description.touched && form.controls.description.errors) { <small class="text-red-600">Description trop courte</small> }
+    </div>
+    <button type="submit" class="bg-blue-700 text-white rounded-lg py-2">Ajouter</button>
+  </form>
+
+  <div class="bg-white rounded-2xl border overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead class="text-left text-slate-500 border-b"><tr><th class="p-3">Sujet</th><th class="p-3">Domaine</th><th class="p-3">Niveau</th><th class="p-3">Description</th><th class="p-3"></th></tr></thead>
+      <tbody>
+        @for (t of topics(); track t.id) {
+          <tr class="border-b last:border-0">
+            <td class="p-3 font-semibold">{{ t.icon }} {{ t.title }}</td>
+            <td class="p-3">{{ domainName(t.domainId) }}</td>
+            <td class="p-3"><select [value]="t.difficulty" (change)="changeLevel(t, $any($event.target).value)" class="border rounded-lg px-2 py-1">@for (l of levels; track l) { <option [value]="l">{{ l | titlecase }}</option> }</select></td>
+            <td class="p-3 text-slate-500">{{ t.description | truncate: 50 }}</td>
+            <td class="p-3"><button type="button" (click)="remove(t)" class="text-red-600">Supprimer</button></td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

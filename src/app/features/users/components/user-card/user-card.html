@@ -1,0 +1,10 @@
+<div class="flex items-center gap-4 bg-white rounded-2xl border p-4 shadow-xs">
+  <span class="w-12 h-12 rounded-full bg-linear-to-br from-blue-600 to-emerald-500 text-white font-semibold grid place-items-center">{{ user().name | initials }}</span>
+  <div class="flex-1 min-w-0">
+    <div class="font-semibold truncate">{{ user().name }}</div>
+    <div class="text-xs text-slate-500 truncate">{{ user().email }} · inscrit le {{ user().createdAt | date: 'dd/MM/yyyy' }}</div>
+  </div>
+  <span class="text-xs rounded-full px-3 py-1" [class]="user().role === 'admin' ? 'bg-purple-100 text-purple-700' : 'bg-slate-100 text-slate-600'">{{ user().role }}</span>
+  <button type="button" (click)="details.emit(user())" appTooltip="Voir le profil" class="text-blue-700 text-sm">Détails</button>
+  <button type="button" (click)="remove.emit(user())" appTooltip="Supprimer l'utilisateur" class="text-red-600">✕</button>
+</div>

@@ -1,0 +1,26 @@
+<div class="max-w-6xl mx-auto mt-4">
+  <div class="flex items-center justify-between mb-4">
+    <h1 class="font-serif text-4xl">Mes favoris <span class="text-slate-400 text-2xl">({{ favorites().length }})</span></h1>
+    <app-view-toggle [(mode)]="mode" />
+  </div>
+
+  @if (favorites().length === 0) {
+    <app-empty-state icon="🤍" title="Aucun favori pour l'instant"><a routerLink="/domains" class="text-blue-700">Explorer les domaines →</a></app-empty-state>
+  } @else if (mode() === 'grid') {
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      @for (t of favorites(); track t.id) { <app-topic-card [topic]="t" (selected)="open($event)" /> }
+    </div>
+  } @else {
+    <div class="bg-white rounded-2xl border divide-y">
+      @for (t of favorites(); track t.id) {
+        <div class="flex items-center gap-4 px-4 py-3">
+          <span class="text-2xl">{{ t.icon }}</span>
+          <div class="flex-1"><div class="font-semibold">{{ t.title }}</div><div class="text-xs text-slate-500">{{ t.category }}</div></div>
+          <app-level-badge [level]="t.difficulty" />
+          <button type="button" (click)="open(t)" class="text-sm text-blue-700">Explorer</button>
+          <button type="button" (click)="fav.toggle(t.id)" class="text-sm text-red-600">Retirer</button>
+        </div>
+      }
+    </div>
+  }
+</div>

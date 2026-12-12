@@ -1,0 +1,1462 @@
+{
+  "domains": [
+    {
+      "id": 1,
+      "name": "Anatomie",
+      "icon": "🫀",
+      "color": "#e11d48",
+      "tagline": "Découvrir le corps humain"
+    },
+    {
+      "id": 2,
+      "name": "Biologie",
+      "icon": "🧬",
+      "color": "#16a34a",
+      "tagline": "Comprendre le vivant"
+    },
+    {
+      "id": 3,
+      "name": "Informatique",
+      "icon": "💻",
+      "color": "#2563eb",
+      "tagline": "Maîtriser le code et la technologie"
+    },
+    {
+      "id": 4,
+      "name": "Physique",
+      "icon": "⚛️",
+      "color": "#7c3aed",
+      "tagline": "Explorer les lois de la nature"
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "domainId": 1,
+      "title": "Cœur",
+      "subtitle": "La pompe infatigable",
+      "category": "Système cardiovasculaire",
+      "difficulty": "facile",
+      "description": "Organe musculaire qui pompe le sang dans tout le corps, apportant oxygène et nutriments à chaque cellule.",
+      "facts": [
+        {
+          "label": "Taille",
+          "value": "Environ un poing fermé"
+        },
+        {
+          "label": "Poids",
+          "value": "250–350 g"
+        },
+        {
+          "label": "Localisation",
+          "value": "Thorax, légèrement à gauche"
+        }
+      ],
+      "didYouKnow": "Il bat environ 100 000 fois par jour.",
+      "color": "#c0392b",
+      "icon": "🫀",
+      "importance": "Le rythme électrique du cœur coordonne chaque battement.",
+      "wiki": "Heart",
+      "glb": "assets/models/anatomy.glb",
+      "credit": "Anatomie : BodyParts3D © DBCLS (CC BY 4.0), modifié par open-anatomy-3d",
+      "focus": [
+        "heart"
+      ],
+      "pad": 0.5,
+      "parts": [
+        {
+          "key": "muscle",
+          "name": "Myocarde (muscle cardiaque)",
+          "color": "#d1495b",
+          "desc": "Muscle puissant qui se contracte pour pomper le sang.",
+          "nodes": [
+            "heart"
+          ]
+        },
+        {
+          "key": "aorta",
+          "name": "Aorte",
+          "color": "#f4a261",
+          "desc": "Plus grosse artère : distribue le sang oxygéné à tout le corps.",
+          "nodes": [
+            "aorta"
+          ]
+        },
+        {
+          "key": "vcs",
+          "name": "Veine cave supérieure",
+          "color": "#4361ee",
+          "desc": "Ramène le sang pauvre en oxygène de la partie haute du corps.",
+          "nodes": [
+            "vena_cava_superior"
+          ]
+        },
+        {
+          "key": "vci",
+          "name": "Veine cave inférieure",
+          "color": "#3a0ca3",
+          "desc": "Ramène le sang de la partie basse du corps.",
+          "nodes": [
+            "vena_cava_inferior"
+          ]
+        },
+        {
+          "key": "pulm",
+          "name": "Vaisseaux pulmonaires",
+          "color": "#9d4edd",
+          "desc": "Relient le cœur aux poumons pour l'oxygénation du sang.",
+          "nodes": [
+            "pulmonary_vessels"
+          ]
+        },
+        {
+          "key": "coro",
+          "name": "Artères coronaires",
+          "color": "#ffd166",
+          "desc": "Irriguent le muscle cardiaque lui-même.",
+          "nodes": [
+            "coronary_arteries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "domainId": 1,
+      "title": "Cerveau",
+      "subtitle": "Centre de commande",
+      "category": "Système nerveux",
+      "difficulty": "moyen",
+      "description": "Organe du système nerveux central qui contrôle la pensée, la mémoire, les émotions et les mouvements.",
+      "facts": [
+        {
+          "label": "Poids",
+          "value": "≈ 1,4 kg"
+        },
+        {
+          "label": "Neurones",
+          "value": "≈ 86 milliards"
+        },
+        {
+          "label": "Localisation",
+          "value": "Boîte crânienne"
+        }
+      ],
+      "didYouKnow": "Il consomme environ 20 % de l'énergie du corps.",
+      "color": "#e8a0a8",
+      "icon": "🧠",
+      "importance": "Il coordonne la pensée, les mouvements et les fonctions vitales.",
+      "wiki": "Human brain",
+      "glb": "assets/models/anatomy.glb",
+      "credit": "Anatomie : BodyParts3D © DBCLS (CC BY 4.0), modifié par open-anatomy-3d",
+      "focus": [
+        "brain"
+      ],
+      "pad": 0.35,
+      "parts": [
+        {
+          "key": "brain",
+          "name": "Cerveau (cortex)",
+          "color": "#e8a0a8",
+          "desc": "Siège de la pensée, de la mémoire et du langage.",
+          "nodes": [
+            "brain"
+          ]
+        },
+        {
+          "key": "cerebellum",
+          "name": "Cervelet",
+          "color": "#4cc9f0",
+          "desc": "Gère l'équilibre et la coordination des mouvements.",
+          "nodes": [
+            "cerebellum"
+          ]
+        },
+        {
+          "key": "stem",
+          "name": "Tronc cérébral",
+          "color": "#f9c74f",
+          "desc": "Contrôle la respiration et le rythme cardiaque.",
+          "nodes": [
+            "brainstem"
+          ]
+        },
+        {
+          "key": "pituitary",
+          "name": "Hypophyse",
+          "color": "#90be6d",
+          "desc": "Glande qui régule les hormones du corps.",
+          "nodes": [
+            "pituitary"
+          ]
+        },
+        {
+          "key": "cord",
+          "name": "Moelle épinière",
+          "color": "#f3722c",
+          "desc": "Relie le cerveau au reste du corps.",
+          "nodes": [
+            "spinal_cord"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "domainId": 1,
+      "title": "Poumons",
+      "subtitle": "Les échangeurs d'air",
+      "category": "Système respiratoire",
+      "difficulty": "facile",
+      "description": "Organes qui assurent les échanges gazeux : entrée de l'oxygène et rejet du dioxyde de carbone.",
+      "facts": [
+        {
+          "label": "Nombre",
+          "value": "2 (droit et gauche)"
+        },
+        {
+          "label": "Alvéoles",
+          "value": "≈ 300 millions"
+        },
+        {
+          "label": "Fonction",
+          "value": "Échanges gazeux"
+        }
+      ],
+      "didYouKnow": "Le poumon droit est plus grand que le gauche.",
+      "color": "#e88a8a",
+      "icon": "🫁",
+      "importance": "Ils oxygènent le sang à chaque respiration.",
+      "wiki": "Lung",
+      "glb": "assets/models/anatomy.glb",
+      "credit": "Anatomie : BodyParts3D © DBCLS (CC BY 4.0), modifié par open-anatomy-3d",
+      "focus": [
+        "lung_r",
+        "lung_l"
+      ],
+      "pad": 0.15,
+      "parts": [
+        {
+          "key": "lr",
+          "name": "Poumon droit",
+          "color": "#f28b82",
+          "desc": "Trois lobes : échanges gazeux avec le sang.",
+          "nodes": [
+            "lung_r"
+          ]
+        },
+        {
+          "key": "ll",
+          "name": "Poumon gauche",
+          "color": "#e56b6f",
+          "desc": "Deux lobes, plus petit pour laisser place au cœur.",
+          "nodes": [
+            "lung_l"
+          ]
+        },
+        {
+          "key": "trachea",
+          "name": "Trachée",
+          "color": "#a8dadc",
+          "desc": "Conduit l'air du larynx vers les bronches.",
+          "nodes": [
+            "trachea"
+          ]
+        },
+        {
+          "key": "bronchi",
+          "name": "Bronches",
+          "color": "#457b9d",
+          "desc": "Branches qui distribuent l'air dans chaque poumon.",
+          "nodes": [
+            "bronchi"
+          ]
+        },
+        {
+          "key": "pulm",
+          "name": "Vaisseaux pulmonaires",
+          "color": "#9d4edd",
+          "desc": "Apportent le sang à oxygéner et le ramènent au cœur.",
+          "nodes": [
+            "pulmonary_vessels"
+          ]
+        },
+        {
+          "key": "diaphragm",
+          "name": "Diaphragme",
+          "color": "#ffb703",
+          "desc": "Muscle principal de la respiration.",
+          "nodes": [
+            "diaphragm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "domainId": 2,
+      "title": "Cellule",
+      "subtitle": "Brique du vivant",
+      "category": "Biologie cellulaire",
+      "difficulty": "facile",
+      "description": "Unité structurelle et fonctionnelle de tous les êtres vivants.",
+      "facts": [
+        {
+          "label": "Types",
+          "value": "Procaryote / Eucaryote"
+        },
+        {
+          "label": "Composants",
+          "value": "Membrane, cytoplasme, noyau"
+        },
+        {
+          "label": "Découverte",
+          "value": "Robert Hooke, 1665"
+        }
+      ],
+      "didYouKnow": "Le corps humain contient environ 37 000 milliards de cellules.",
+      "color": "#4ade80",
+      "icon": "🔬",
+      "importance": "Toute maladie commence par un dysfonctionnement cellulaire.",
+      "wiki": "Cell (biology)",
+      "model": "cell",
+      "parts": [
+        {
+          "key": "membrane",
+          "name": "Membrane plasmique",
+          "color": "#7ed957",
+          "desc": "Sépare la cellule de l'extérieur et contrôle les échanges."
+        },
+        {
+          "key": "nucleus",
+          "name": "Noyau",
+          "color": "#7b2cbf",
+          "desc": "Contient l'ADN et pilote la cellule."
+        },
+        {
+          "key": "nucleolus",
+          "name": "Nucléole",
+          "color": "#3c096c",
+          "desc": "Fabrique les ribosomes."
+        },
+        {
+          "key": "mito",
+          "name": "Mitochondries",
+          "color": "#f77f00",
+          "desc": "Produisent l'énergie (ATP)."
+        },
+        {
+          "key": "er",
+          "name": "Réticulum endoplasmique",
+          "color": "#4895ef",
+          "desc": "Synthèse et transport des protéines."
+        },
+        {
+          "key": "golgi",
+          "name": "Appareil de Golgi",
+          "color": "#ffd60a",
+          "desc": "Emballe et expédie les protéines."
+        },
+        {
+          "key": "lyso",
+          "name": "Lysosomes",
+          "color": "#e63946",
+          "desc": "Digèrent les déchets de la cellule."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "domainId": 2,
+      "title": "ADN",
+      "subtitle": "Le code de la vie",
+      "category": "Génétique",
+      "difficulty": "moyen",
+      "description": "Molécule en double hélice portant l'information génétique des organismes.",
+      "facts": [
+        {
+          "label": "Structure",
+          "value": "Double hélice"
+        },
+        {
+          "label": "Bases",
+          "value": "A, T, C, G"
+        },
+        {
+          "label": "Modèle",
+          "value": "Watson & Crick, 1953"
+        }
+      ],
+      "didYouKnow": "Déroulé, l'ADN d'une cellule humaine mesure environ 2 m.",
+      "color": "#3b82f6",
+      "icon": "🧬",
+      "importance": "Les mutations de l'ADN causent de nombreuses maladies génétiques.",
+      "wiki": "DNA",
+      "model": "dna",
+      "parts": [
+        {
+          "key": "strand1",
+          "name": "Brin 1 (sucre-phosphate)",
+          "color": "#3a86ff",
+          "desc": "Squelette formé de sucres et de phosphates."
+        },
+        {
+          "key": "strand2",
+          "name": "Brin 2 (complémentaire)",
+          "color": "#fb5607",
+          "desc": "Brin antiparallèle qui s'enroule avec le premier."
+        },
+        {
+          "key": "at",
+          "name": "Paires A–T",
+          "color": "#ffbe0b",
+          "desc": "Adénine–Thymine : 2 liaisons hydrogène."
+        },
+        {
+          "key": "gc",
+          "name": "Paires G–C",
+          "color": "#06d6a0",
+          "desc": "Guanine–Cytosine : 3 liaisons hydrogène."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "domainId": 2,
+      "title": "Mitochondrie",
+      "subtitle": "Centrale énergétique",
+      "category": "Biologie cellulaire",
+      "difficulty": "moyen",
+      "description": "Organite qui produit l'énergie (ATP) de la cellule par respiration cellulaire.",
+      "facts": [
+        {
+          "label": "Produit",
+          "value": "ATP"
+        },
+        {
+          "label": "Processus",
+          "value": "Respiration cellulaire"
+        },
+        {
+          "label": "Particularité",
+          "value": "Possède son propre ADN"
+        }
+      ],
+      "didYouKnow": "Les mitochondries sont héritées de la mère.",
+      "color": "#f59e0b",
+      "icon": "⚡",
+      "importance": "Les maladies mitochondriales touchent les organes très consommateurs d'énergie.",
+      "wiki": "Mitochondrion",
+      "model": "mito",
+      "parts": [
+        {
+          "key": "outer",
+          "name": "Membrane externe",
+          "color": "#f4a261",
+          "desc": "Enveloppe lisse perméable aux petites molécules."
+        },
+        {
+          "key": "inner",
+          "name": "Membrane interne",
+          "color": "#e76f51",
+          "desc": "Siège de la chaîne respiratoire."
+        },
+        {
+          "key": "cristae",
+          "name": "Crêtes mitochondriales",
+          "color": "#9d0208",
+          "desc": "Replis qui augmentent la surface de production d'ATP."
+        },
+        {
+          "key": "matrix",
+          "name": "Matrice",
+          "color": "#ffd166",
+          "desc": "Contient les enzymes du cycle de Krebs."
+        },
+        {
+          "key": "mtdna",
+          "name": "ADN mitochondrial",
+          "color": "#4361ee",
+          "desc": "Petit génome propre à la mitochondrie."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "domainId": 1,
+      "title": "Foie",
+      "subtitle": "L'usine chimique",
+      "category": "Système digestif",
+      "difficulty": "moyen",
+      "description": "Plus grosse glande du corps : il filtre le sang, produit la bile et stocke l'énergie.",
+      "facts": [
+        {
+          "label": "Poids",
+          "value": "≈ 1,5 kg"
+        },
+        {
+          "label": "Localisation",
+          "value": "Abdomen, côté droit"
+        },
+        {
+          "label": "Fonction",
+          "value": "Filtre et métabolise le sang"
+        }
+      ],
+      "didYouKnow": "Le foie peut se régénérer après une ablation partielle.",
+      "importance": "Détoxification, production de bile et stockage du glycogène.",
+      "color": "#8b3a2f",
+      "icon": "🩺",
+      "wiki": "Liver",
+      "glb": "assets/models/anatomy.glb",
+      "credit": "Anatomie : BodyParts3D © DBCLS (CC BY 4.0), modifié par open-anatomy-3d",
+      "focus": [
+        "liver"
+      ],
+      "pad": 0.5,
+      "parts": [
+        {
+          "key": "liver",
+          "name": "Foie",
+          "color": "#8b3a2f",
+          "desc": "Filtre le sang, produit la bile, stocke le glycogène.",
+          "nodes": [
+            "liver"
+          ]
+        },
+        {
+          "key": "gall",
+          "name": "Vésicule biliaire",
+          "color": "#2a9d8f",
+          "desc": "Stocke et concentre la bile.",
+          "nodes": [
+            "gallbladder"
+          ]
+        },
+        {
+          "key": "pancreas",
+          "name": "Pancréas",
+          "color": "#e9c46a",
+          "desc": "Produit les enzymes digestives et l'insuline.",
+          "nodes": [
+            "pancreas"
+          ]
+        },
+        {
+          "key": "vci",
+          "name": "Veine cave inférieure",
+          "color": "#3a0ca3",
+          "desc": "Ramène le sang filtré vers le cœur.",
+          "nodes": [
+            "vena_cava_inferior"
+          ]
+        },
+        {
+          "key": "stomach",
+          "name": "Estomac",
+          "color": "#f4a261",
+          "desc": "Poche musculaire qui brasse et digère les aliments.",
+          "nodes": [
+            "stomach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "domainId": 1,
+      "title": "Reins",
+      "subtitle": "Les filtres du sang",
+      "category": "Système urinaire",
+      "difficulty": "moyen",
+      "description": "Deux organes qui filtrent le sang, éliminent les déchets et régulent l'eau du corps.",
+      "facts": [
+        {
+          "label": "Nombre",
+          "value": "2"
+        },
+        {
+          "label": "Taille",
+          "value": "≈ 11 cm"
+        },
+        {
+          "label": "Fonction",
+          "value": "Filtrent le sang, produisent l'urine"
+        }
+      ],
+      "didYouKnow": "Les reins filtrent environ 180 litres de sang par jour.",
+      "importance": "Ils maintiennent l'équilibre en eau et en sels minéraux.",
+      "color": "#a04040",
+      "icon": "🫘",
+      "wiki": "Kidney",
+      "glb": "assets/models/anatomy.glb",
+      "credit": "Anatomie : BodyParts3D © DBCLS (CC BY 4.0), modifié par open-anatomy-3d",
+      "focus": [
+        "kidney_l",
+        "kidney_r"
+      ],
+      "pad": 0.6,
+      "parts": [
+        {
+          "key": "kr",
+          "name": "Rein droit",
+          "color": "#b5483a",
+          "desc": "Filtre le sang et produit l'urine.",
+          "nodes": [
+            "kidney_r"
+          ]
+        },
+        {
+          "key": "kl",
+          "name": "Rein gauche",
+          "color": "#c1121f",
+          "desc": "Filtre le sang et produit l'urine.",
+          "nodes": [
+            "kidney_l"
+          ]
+        },
+        {
+          "key": "ar",
+          "name": "Glande surrénale droite",
+          "color": "#f4a261",
+          "desc": "Produit l'adrénaline et le cortisol.",
+          "nodes": [
+            "adrenal_r"
+          ]
+        },
+        {
+          "key": "al",
+          "name": "Glande surrénale gauche",
+          "color": "#ffd166",
+          "desc": "Produit l'adrénaline et le cortisol.",
+          "nodes": [
+            "adrenal_l"
+          ]
+        },
+        {
+          "key": "ur",
+          "name": "Uretère droit",
+          "color": "#2a9d8f",
+          "desc": "Conduit l'urine du rein vers la vessie.",
+          "nodes": [
+            "ureter_r"
+          ]
+        },
+        {
+          "key": "ul",
+          "name": "Uretère gauche",
+          "color": "#4cc9f0",
+          "desc": "Conduit l'urine du rein vers la vessie.",
+          "nodes": [
+            "ureter_l"
+          ]
+        },
+        {
+          "key": "vci",
+          "name": "Veine cave inférieure",
+          "color": "#3a0ca3",
+          "desc": "Reçoit le sang filtré par les reins.",
+          "nodes": [
+            "vena_cava_inferior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "domainId": 3,
+      "title": "Processeur (CPU)",
+      "subtitle": "Le cerveau du PC",
+      "category": "Matériel",
+      "difficulty": "moyen",
+      "description": "Circuit qui exécute les instructions des programmes et coordonne le travail de l'ordinateur.",
+      "facts": [
+        {
+          "label": "Rôle",
+          "value": "Exécute les instructions"
+        },
+        {
+          "label": "Fréquence",
+          "value": "2 à 5 GHz"
+        },
+        {
+          "label": "Fabricants",
+          "value": "Intel, AMD"
+        }
+      ],
+      "didYouKnow": "Un processeur moderne contient des milliards de transistors.",
+      "importance": "Sans lui, aucun programme ne peut s'exécuter.",
+      "color": "#0f766e",
+      "icon": "⚙️",
+      "wiki": "Central processing unit",
+      "model": "cpu",
+      "parts": [
+        {
+          "key": "substrate",
+          "name": "Substrat (PCB)",
+          "color": "#2d6a4f",
+          "desc": "Circuit imprimé qui porte la puce."
+        },
+        {
+          "key": "die",
+          "name": "Puce (die)",
+          "color": "#4361ee",
+          "desc": "Silicium contenant des milliards de transistors."
+        },
+        {
+          "key": "ihs",
+          "name": "Dissipateur intégré (IHS)",
+          "color": "#ced4da",
+          "desc": "Protège la puce et évacue la chaleur."
+        },
+        {
+          "key": "pins",
+          "name": "Contacts (LGA/PGA)",
+          "color": "#e9c46a",
+          "desc": "Relient le processeur à la carte mère."
+        },
+        {
+          "key": "mark",
+          "name": "Repère de montage",
+          "color": "#e63946",
+          "desc": "Indique l'orientation d'installation."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "domainId": 3,
+      "title": "Mémoire RAM",
+      "subtitle": "La mémoire de travail",
+      "category": "Matériel",
+      "difficulty": "facile",
+      "description": "Mémoire rapide et temporaire où l'ordinateur place les données en cours d'utilisation.",
+      "facts": [
+        {
+          "label": "Rôle",
+          "value": "Mémoire de travail"
+        },
+        {
+          "label": "Capacité",
+          "value": "8 à 64 Go"
+        },
+        {
+          "label": "Volatilité",
+          "value": "Effacée à l'extinction"
+        }
+      ],
+      "didYouKnow": "La RAM est des milliers de fois plus rapide qu'un disque dur.",
+      "importance": "Plus de RAM permet d'ouvrir plus d'applications en même temps.",
+      "color": "#16a34a",
+      "icon": "💾",
+      "wiki": "Random-access memory",
+      "model": "ram",
+      "parts": [
+        {
+          "key": "pcb",
+          "name": "Circuit imprimé",
+          "color": "#2d6a4f",
+          "desc": "Support des puces et des pistes."
+        },
+        {
+          "key": "chips",
+          "name": "Puces DRAM",
+          "color": "#343a40",
+          "desc": "Stockent les données temporaires."
+        },
+        {
+          "key": "contacts",
+          "name": "Contacts dorés",
+          "color": "#e9c46a",
+          "desc": "Connexion au slot DIMM."
+        },
+        {
+          "key": "heatsink",
+          "name": "Dissipateur",
+          "color": "#adb5bd",
+          "desc": "Évacue la chaleur des puces."
+        },
+        {
+          "key": "notch",
+          "name": "Encoche de détrompage",
+          "color": "#e63946",
+          "desc": "Empêche le mauvais sens d'insertion."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "domainId": 3,
+      "title": "Carte mère",
+      "subtitle": "Le système nerveux du PC",
+      "category": "Matériel",
+      "difficulty": "moyen",
+      "description": "Circuit imprimé principal qui relie le processeur, la mémoire, le stockage et les périphériques.",
+      "facts": [
+        {
+          "label": "Rôle",
+          "value": "Relie tous les composants"
+        },
+        {
+          "label": "Formats",
+          "value": "ATX, micro-ATX, ITX"
+        },
+        {
+          "label": "Contient",
+          "value": "Socket, slots RAM, PCIe"
+        }
+      ],
+      "didYouKnow": "Le chipset détermine les composants compatibles.",
+      "importance": "Elle détermine les possibilités d'évolution d'un PC.",
+      "color": "#065f46",
+      "icon": "🔌",
+      "wiki": "Motherboard",
+      "model": "mobo",
+      "parts": [
+        {
+          "key": "pcb",
+          "name": "Circuit imprimé (PCB)",
+          "color": "#1b4332",
+          "desc": "Relie tous les composants."
+        },
+        {
+          "key": "socket",
+          "name": "Socket processeur",
+          "color": "#adb5bd",
+          "desc": "Accueille le CPU."
+        },
+        {
+          "key": "ram",
+          "name": "Slots mémoire (DIMM)",
+          "color": "#ff9f1c",
+          "desc": "Accueillent les barrettes de RAM."
+        },
+        {
+          "key": "pcie",
+          "name": "Slot PCIe",
+          "color": "#4361ee",
+          "desc": "Pour la carte graphique et les extensions."
+        },
+        {
+          "key": "chipset",
+          "name": "Chipset",
+          "color": "#9d4edd",
+          "desc": "Gère les échanges entre composants."
+        },
+        {
+          "key": "caps",
+          "name": "Condensateurs",
+          "color": "#ffd166",
+          "desc": "Stabilisent l'alimentation."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "domainId": 3,
+      "title": "SSD",
+      "subtitle": "Stockage ultra-rapide",
+      "category": "Matériel",
+      "difficulty": "facile",
+      "description": "Unité de stockage à mémoire flash, sans pièce mobile, bien plus rapide qu'un disque dur.",
+      "facts": [
+        {
+          "label": "Technologie",
+          "value": "Mémoire flash NAND"
+        },
+        {
+          "label": "Pièces mobiles",
+          "value": "Aucune"
+        },
+        {
+          "label": "Interfaces",
+          "value": "SATA, NVMe"
+        }
+      ],
+      "didYouKnow": "Un SSD NVMe peut dépasser 7 000 Mo/s en lecture.",
+      "importance": "Accélère le démarrage et le chargement des applications.",
+      "color": "#334155",
+      "icon": "💽",
+      "wiki": "Solid-state drive",
+      "model": "ssd",
+      "parts": [
+        {
+          "key": "pcb",
+          "name": "Circuit imprimé",
+          "color": "#1d3557",
+          "desc": "Support des composants."
+        },
+        {
+          "key": "controller",
+          "name": "Contrôleur",
+          "color": "#e63946",
+          "desc": "Gère la lecture, l'écriture et l'usure."
+        },
+        {
+          "key": "nand",
+          "name": "Puces NAND",
+          "color": "#343a40",
+          "desc": "Mémoire flash qui stocke les données."
+        },
+        {
+          "key": "connector",
+          "name": "Connecteur M.2",
+          "color": "#e9c46a",
+          "desc": "Liaison PCIe / NVMe avec la carte mère."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "domainId": 3,
+      "title": "Carte graphique",
+      "subtitle": "Le moteur de l'image",
+      "category": "Matériel",
+      "difficulty": "difficile",
+      "description": "Carte dotée d'un processeur spécialisé (GPU) pour le calcul graphique et le calcul parallèle.",
+      "facts": [
+        {
+          "label": "Rôle",
+          "value": "Calcul graphique parallèle"
+        },
+        {
+          "label": "Mémoire",
+          "value": "VRAM (GDDR)"
+        },
+        {
+          "label": "Usages",
+          "value": "Jeux, IA, rendu 3D"
+        }
+      ],
+      "didYouKnow": "Les GPU servent aussi à entraîner les réseaux de neurones.",
+      "importance": "Indispensable à l'affichage 3D et à l'intelligence artificielle.",
+      "color": "#111827",
+      "icon": "🎮",
+      "wiki": "Graphics card",
+      "model": "gpu",
+      "parts": [
+        {
+          "key": "shroud",
+          "name": "Carénage",
+          "color": "#343a40",
+          "desc": "Guide l'air vers le radiateur."
+        },
+        {
+          "key": "fans",
+          "name": "Ventilateurs",
+          "color": "#4361ee",
+          "desc": "Refroidissent le processeur graphique."
+        },
+        {
+          "key": "heatsink",
+          "name": "Radiateur à ailettes",
+          "color": "#adb5bd",
+          "desc": "Dissipe la chaleur du GPU."
+        },
+        {
+          "key": "bracket",
+          "name": "Équerre de fixation",
+          "color": "#ced4da",
+          "desc": "Fixe la carte au boîtier et porte les ports."
+        },
+        {
+          "key": "pcie",
+          "name": "Connecteur PCIe",
+          "color": "#e9c46a",
+          "desc": "Liaison avec la carte mère."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "domainId": 3,
+      "title": "Disque dur",
+      "subtitle": "Stockage magnétique",
+      "category": "Matériel",
+      "difficulty": "facile",
+      "description": "Unité de stockage qui enregistre les données sur des plateaux magnétiques en rotation.",
+      "facts": [
+        {
+          "label": "Technologie",
+          "value": "Plateaux magnétiques"
+        },
+        {
+          "label": "Vitesse",
+          "value": "5 400 / 7 200 tr/min"
+        },
+        {
+          "label": "Capacité",
+          "value": "1 à 20 To"
+        }
+      ],
+      "didYouKnow": "Le premier disque dur IBM (1956) pesait plus d'une tonne.",
+      "importance": "Stockage économique pour de grands volumes de données.",
+      "color": "#64748b",
+      "icon": "🗄️",
+      "wiki": "Hard disk drive",
+      "model": "hdd",
+      "parts": [
+        {
+          "key": "case",
+          "name": "Boîtier métallique",
+          "color": "#adb5bd",
+          "desc": "Protège les plateaux de la poussière."
+        },
+        {
+          "key": "platter",
+          "name": "Plateau magnétique",
+          "color": "#90e0ef",
+          "desc": "Disque qui stocke les données."
+        },
+        {
+          "key": "spindle",
+          "name": "Axe moteur",
+          "color": "#4361ee",
+          "desc": "Fait tourner les plateaux."
+        },
+        {
+          "key": "arm",
+          "name": "Bras de lecture/écriture",
+          "color": "#e63946",
+          "desc": "Déplace la tête au-dessus du plateau."
+        },
+        {
+          "key": "pcb",
+          "name": "Carte contrôleur",
+          "color": "#2d6a4f",
+          "desc": "Pilote le disque."
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "questions": [
+        {
+          "text": "Combien de cavités a le cœur ?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2
+        },
+        {
+          "text": "Que transporte le sang artériel ?",
+          "options": [
+            "CO2",
+            "Oxygène",
+            "Urine",
+            "Lymphe"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "topicId": 2,
+      "questions": [
+        {
+          "text": "Quel est l'unité de base du système nerveux ?",
+          "options": [
+            "Le neurone",
+            "L'alvéole",
+            "Le néphron",
+            "Le muscle"
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Où se trouve le cerveau ?",
+          "options": [
+            "Thorax",
+            "Abdomen",
+            "Crâne",
+            "Bassin"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "topicId": 3,
+      "questions": [
+        {
+          "text": "Où se font les échanges gazeux ?",
+          "options": [
+            "Bronches",
+            "Alvéoles",
+            "Trachée",
+            "Larynx"
+          ],
+          "answer": 1
+        },
+        {
+          "text": "Quel gaz est rejeté ?",
+          "options": [
+            "O2",
+            "N2",
+            "CO2",
+            "H2"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "topicId": 4,
+      "questions": [
+        {
+          "text": "Quelle structure contient l'ADN chez les eucaryotes ?",
+          "options": [
+            "Noyau",
+            "Ribosome",
+            "Membrane",
+            "Vacuole"
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Qui a découvert la cellule ?",
+          "options": [
+            "Pasteur",
+            "Hooke",
+            "Darwin",
+            "Mendel"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "topicId": 5,
+      "questions": [
+        {
+          "text": "Quelles bases forment l'ADN ?",
+          "options": [
+            "A, U, C, G",
+            "A, T, C, G",
+            "A, T, U, G",
+            "C, G, X, Y"
+          ],
+          "answer": 1
+        },
+        {
+          "text": "A s'apparie avec :",
+          "options": [
+            "C",
+            "G",
+            "T",
+            "A"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "topicId": 6,
+      "questions": [
+        {
+          "text": "Quelle molécule énergétique est produite ?",
+          "options": [
+            "ADN",
+            "ATP",
+            "ARN",
+            "Glucose"
+          ],
+          "answer": 1
+        },
+        {
+          "text": "Quel processus a lieu dans la mitochondrie ?",
+          "options": [
+            "Photosynthèse",
+            "Respiration cellulaire",
+            "Mitose",
+            "Digestion"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "topicId": 7,
+      "questions": [
+        {
+          "text": "Quel organe produit la bile ?",
+          "options": [
+            "Foie",
+            "Rein",
+            "Pancréas",
+            "Rate"
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Où se situe le foie ?",
+          "options": [
+            "Abdomen droit",
+            "Thorax gauche",
+            "Crâne",
+            "Bassin"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "topicId": 8,
+      "questions": [
+        {
+          "text": "Combien de reins a-t-on en général ?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1
+        },
+        {
+          "text": "Quelle unité filtre le sang ?",
+          "options": [
+            "Néphron",
+            "Neurone",
+            "Alvéole",
+            "Villosité"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "topicId": 9,
+      "questions": [
+        {
+          "text": "Que signifie CPU ?",
+          "options": [
+            "Central Processing Unit",
+            "Computer Power Unit",
+            "Core Process Utility",
+            "Central Program Unit"
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Quelle unité mesure la fréquence ?",
+          "options": [
+            "Watt",
+            "GHz",
+            "Mo",
+            "Pixel"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "topicId": 10,
+      "questions": [
+        {
+          "text": "La RAM est-elle volatile ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Parfois",
+            "Seulement la DDR"
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Que signifie RAM ?",
+          "options": [
+            "Random Access Memory",
+            "Read Access Memory",
+            "Rapid Active Memory",
+            "Run All Memory"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "topicId": 11,
+      "questions": [
+        {
+          "text": "Où se branche le processeur ?",
+          "options": [
+            "Socket",
+            "Slot SATA",
+            "Port USB",
+            "Ventilateur"
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Quel format est le plus courant ?",
+          "options": [
+            "ATX",
+            "A4",
+            "B5",
+            "XLR"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "topicId": 12,
+      "questions": [
+        {
+          "text": "Un SSD a-t-il des pièces mobiles ?",
+          "options": [
+            "Non",
+            "Oui",
+            "Un plateau",
+            "Un moteur"
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Quelle interface est la plus rapide ?",
+          "options": [
+            "NVMe",
+            "IDE",
+            "Disquette",
+            "SATA 1"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "topicId": 13,
+      "questions": [
+        {
+          "text": "Que signifie GPU ?",
+          "options": [
+            "Graphics Processing Unit",
+            "General Power Unit",
+            "Game Process Utility",
+            "Graphic Program Unit"
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Quelle mémoire utilise un GPU ?",
+          "options": [
+            "VRAM",
+            "ROM",
+            "BIOS",
+            "Cache disque"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "topicId": 14,
+      "questions": [
+        {
+          "text": "Que contient un disque dur ?",
+          "options": [
+            "Des plateaux magnétiques",
+            "Des puces flash",
+            "Des lasers",
+            "Des fibres"
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Comparé à un SSD, il est :",
+          "options": [
+            "Plus lent",
+            "Plus rapide",
+            "Identique",
+            "Sans rapport"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Attention",
+      "topicId": 2,
+      "content": "**Organe **du système nerveux central qui contrôle la pensée, la mémoire, les émotions et les mouvements.",
+      "tags": [],
+      "userId": 0,
+      "createdAt": "2026-12-09T13:28:09.090Z",
+      "id": 1
+    },
+    {
+      "title": "info",
+      "topicId": 9,
+      "content": "**Organe **du système nerveux central qui contrôle la pensée, la mémoire, les émotions et les mouvements.",
+      "tags": [],
+      "userId": 0,
+      "createdAt": "2026-12-09T13:28:41.866Z",
+      "id": 2
+    },
+    {
+      "title": "foie ",
+      "topicId": 7,
+      "content": "Organe du système nerveux central qui contrôle la pensée, la mémoire, les émotions et les mouvements.",
+      "tags": [],
+      "userId": 3,
+      "createdAt": "2026-12-09T14:48:53.920Z",
+      "id": 3
+    },
+    {
+      "title": "Attention",
+      "topicId": 3,
+      "content": "**Organe **du système nerveux central qui contrôle la pensée, la __mémoire__, les émotions et les mouvements.",
+      "tags": [],
+      "userId": 3,
+      "createdAt": "2026-12-09T14:49:19.998Z",
+      "id": 4
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Marwa",
+      "email": "test@edu.com",
+      "password": "123456",
+      "role": "user",
+      "createdAt": "2026-01-10T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Admin EduVerse",
+      "email": "admin@edu.com",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "name": "yassmina ",
+      "email": "yassmina.werghemmi@isimg.tn",
+      "password": "yassmina1.",
+      "role": "user",
+      "createdAt": "2026-12-09T08:45:47.898Z",
+      "id": 3
+    }
+  ]
+}

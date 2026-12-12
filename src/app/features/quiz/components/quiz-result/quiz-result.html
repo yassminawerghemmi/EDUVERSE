@@ -1,0 +1,5 @@
+<div class="text-center">
+  <div class="text-6xl font-extrabold bg-linear-to-r from-blue-600 to-emerald-500 bg-clip-text text-transparent">{{ score() }} / {{ total() }}</div>
+  <p class="mt-2 text-slate-600">{{ percent() }} % de bonnes réponses — {{ message() }}</p>
+  <button type="button" (click)="retry.emit()" class="mt-5 rounded-full bg-blue-700 text-white px-5 py-2">Recommencer</button>
+</div>

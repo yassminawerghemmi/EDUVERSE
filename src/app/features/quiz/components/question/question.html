@@ -1,0 +1,6 @@
+<h3 class="font-semibold text-lg mb-3">{{ question().text }}</h3>
+<div class="grid gap-2">
+  @for (o of question().options; track $index) {
+    <button type="button" (click)="choose($index)" class="text-left border rounded-lg px-4 py-2 transition" [class]="style($index)">{{ o }}</button>
+  }
+</div>

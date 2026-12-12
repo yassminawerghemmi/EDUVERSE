@@ -1,0 +1,21 @@
+<div class="max-w-xl mx-auto mt-6 bg-white rounded-3xl shadow-[0_10px_40px_rgba(30,64,120,.08)] p-6">
+  @if (!quiz()) {
+    <app-empty-state icon="❓" title="Aucun quiz disponible pour ce sujet">
+      <a routerLink="/explore" class="text-blue-700">← Retour à l'exploration</a>
+    </app-empty-state>
+  } @else {
+    <div class="flex items-center justify-between mb-3">
+      <h2 class="font-serif text-2xl">Quiz : {{ topic()?.title }}</h2>
+      <a routerLink="/explore" class="text-sm text-blue-700">Quitter</a>
+    </div>
+    <div class="h-2 rounded-full bg-slate-100 mb-5 overflow-hidden"><div class="h-full bg-linear-to-r from-blue-600 to-emerald-400 transition-all" [style.width.%]="progress()"></div></div>
+    @if (finished()) {
+      <app-quiz-result [score]="score()" [total]="total()" (retry)="reset()" />
+    } @else {
+      @if (current(); as q) {
+        <p class="text-sm text-slate-400 mb-2">Question {{ index() + 1 }} / {{ total() }}</p>
+        <app-question [question]="q" (answered)="onAnswer($event)" />
+      }
+    }
+  }
+</div>

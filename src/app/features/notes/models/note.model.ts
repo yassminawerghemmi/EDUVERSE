@@ -1,0 +1,2 @@
+export interface Note { id?: number; userId: number; topicId: number; title: string; content: string; createdAt: string; }
+export interface Note { id?: number; userId: number; topicId: number; title: string; content: string; tags?: string[]; createdAt: string; }

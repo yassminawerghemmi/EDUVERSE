@@ -1,0 +1,32 @@
+<div #host class="absolute inset-x-0 top-0 bottom-36 touch-none cursor-grab active:cursor-grabbing">
+  @for (p of topic.parts; track p.key; let i = $index) {
+    <button class="hs group absolute -translate-x-1/2 -translate-y-1/2 w-5 h-5 rounded-full border-[3px] border-white shadow-lg transition-transform hover:scale-125 z-10"
+      [style.background]="p.color" [class.scale-150]="activePart === i"
+      (pointerdown)="$event.stopPropagation()" (mouseenter)="partHover.emit(i)" (mouseleave)="partHover.emit(-1)" (click)="partPick.emit(i)">
+      <span class="pointer-events-none absolute left-1/2 bottom-7 -translate-x-1/2 whitespace-nowrap rounded-lg bg-slate-900/90 text-white text-xs px-2.5 py-1 shadow-lg"
+            [class]="labels || activePart === i ? 'block' : 'hidden group-hover:block'">
+        <i class="inline-block w-2 h-2 rounded-full mr-1.5" [style.background]="p.color"></i>{{ p.name }}
+      </span>
+    </button>
+  }
+</div>
+@if (loading) { <div class="absolute inset-x-0 top-0 bottom-36 grid place-items-center text-slate-500 text-sm pointer-events-none">Chargement du modèle 3D…</div> }
+
+<div class="absolute left-5 top-5 w-14 bg-white rounded-2xl shadow-lg py-2 flex flex-col items-center text-slate-600">
+  <button (click)="reset()" class="py-2 w-full text-center hover:text-teal-700"><div class="text-lg">↺</div><div class="text-[9px]">Réinit.</div></button>
+  <button (click)="zoom(-1)" class="py-2 w-full text-center hover:text-teal-700"><div class="text-lg">⌕</div><div class="text-[9px]">Zoom</div></button>
+  <button (click)="labels = !labels" class="py-2 w-full text-center" [class.bg-teal-50]="labels"><div class="text-lg">☰</div><div class="text-[9px]">Noms</div></button>
+  <button (click)="cross = !cross; apply()" class="py-2 w-full text-center" [class.bg-teal-50]="cross"><div class="text-lg">⛶</div><div class="text-[9px]">Coupe</div></button>
+  <button (click)="wire = !wire; apply()" class="py-2 w-full text-center" [class.bg-teal-50]="wire"><div class="text-lg">≋</div><div class="text-[9px]">Couches</div></button>
+</div>
+<div class="absolute left-24 top-5 bg-white rounded-xl shadow px-3 py-1.5 flex items-center gap-2 text-xs">
+  ↻ Rotation auto
+  <button (click)="autoRotate = !autoRotate" class="w-9 h-5 rounded-full relative transition" [class]="autoRotate ? 'bg-blue-600' : 'bg-slate-300'">
+    <span class="absolute top-0.5 w-4 h-4 rounded-full bg-white transition-all" [class]="autoRotate ? 'left-[18px]' : 'left-0.5'"></span>
+  </button>
+</div>
+<div class="absolute left-24 top-[72px] bg-white rounded-xl shadow flex flex-col text-xl text-slate-600">
+  <button (click)="zoom(-1)" class="px-3 py-2 hover:text-teal-700">+</button>
+  <button (click)="zoom(1)" class="px-3 py-2 border-t hover:text-teal-700">−</button>
+</div>
+

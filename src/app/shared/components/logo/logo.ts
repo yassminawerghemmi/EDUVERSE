@@ -1,0 +1,4 @@
+import { Component, input } from '@angular/core';
+
+@Component({ selector: 'app-logo', standalone: true, templateUrl: './logo.html', styleUrl: './logo.css' })
+export class Logo { size = input(40); }

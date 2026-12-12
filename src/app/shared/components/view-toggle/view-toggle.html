@@ -1,0 +1,4 @@
+<div class="inline-flex rounded-full border bg-white p-1 text-sm shadow-xs">
+  <button type="button" appTooltip="Affichage en grille" (click)="mode.set('grid')" class="px-3 py-1 rounded-full" [class]="mode() === 'grid' ? 'bg-blue-700 text-white' : 'text-slate-600'">▦ Grille</button>
+  <button type="button" appTooltip="Affichage en liste" (click)="mode.set('list')" class="px-3 py-1 rounded-full" [class]="mode() === 'list' ? 'bg-blue-700 text-white' : 'text-slate-600'">☰ Liste</button>
+</div>

@@ -1,0 +1,18 @@
+<div class="max-w-xl mx-auto mt-6">
+  @if (user(); as u) {
+    <div class="bg-white rounded-3xl shadow-[0_10px_40px_rgba(30,64,120,.08)] p-8 text-center">
+      <span class="w-24 h-24 mx-auto rounded-full bg-linear-to-br from-blue-600 to-emerald-500 text-white text-3xl font-bold grid place-items-center">{{ u.name | initials }}</span>
+      <h1 class="font-serif text-3xl mt-3">{{ u.name }}</h1>
+      <p class="text-slate-500">{{ u.email }}</p>
+      <span class="inline-block mt-2 text-xs rounded-full px-3 py-1" [class]="u.role === 'admin' ? 'bg-purple-100 text-purple-700' : 'bg-slate-100 text-slate-600'">{{ u.role }}</span>
+      <dl class="grid grid-cols-2 gap-3 mt-6 text-left text-sm">
+        <div class="rounded-xl bg-slate-50 p-3"><dt class="text-slate-500">Inscrit le</dt><dd class="font-semibold">{{ u.createdAt ? (u.createdAt | date: 'dd/MM/yyyy') : '—' }}</dd></div>
+        @if (isMe()) { <div class="rounded-xl bg-slate-50 p-3"><dt class="text-slate-500">Favoris</dt><dd class="font-semibold">{{ fav.count() }}</dd></div> }
+      </dl>
+      <div class="mt-6 flex justify-center gap-3 text-sm">
+        @if (isMe()) { <a routerLink="/favorites" class="text-blue-700">Mes favoris</a><a routerLink="/notes" class="text-blue-700">Mes notes</a> }
+        @else { <a routerLink="/admin/users" class="text-blue-700">← Retour aux utilisateurs</a> }
+      </div>
+    </div>
+  } @else { <p class="text-center text-slate-500">Utilisateur introuvable.</p> }
+</div>

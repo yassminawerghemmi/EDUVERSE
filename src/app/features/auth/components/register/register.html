@@ -1,0 +1,19 @@
+<app-auth-shell>
+  <form [formGroup]="form" (ngSubmit)="submit()" class="bg-white rounded-[28px] shadow-[0_20px_60px_rgba(15,40,100,.12)] p-8 grid gap-4">
+    <div>
+      <h2 class="text-4xl font-extrabold text-[#0a2a66]">Créer un compte</h2>
+      <p class="text-slate-500 mt-1 text-lg">Rejoignez EduVerse gratuitement</p>
+      <div class="w-24 h-0.5 bg-emerald-500 mt-2"></div>
+    </div>
+
+    <div><app-auth-field [control]="form.controls.name" icon="user" placeholder="Nom complet" [messages]="nameMessages" /></div>
+    <div><app-auth-field [control]="form.controls.email" type="email" icon="mail" placeholder="Adresse e-mail" [messages]="emailMessages" /></div>
+    <div><app-auth-field [control]="form.controls.password" type="password" icon="lock" placeholder="Mot de passe" [messages]="passwordMessages" /></div>
+    <div><app-auth-field [control]="form.controls.confirm" type="password" icon="lock" placeholder="Confirmer le mot de passe" [messages]="confirmMessages" [groupError]="form.errors?.['mismatch'] ? 'Les mots de passe diffèrent' : ''" /></div>
+
+    <button type="submit" [disabled]="busy()" class="rounded-full py-3.5 text-white text-lg font-semibold shadow-lg bg-linear-to-r from-blue-600 to-emerald-400 hover:opacity-90 transition disabled:opacity-60">
+      {{ busy() ? 'Création…' : 'Créer mon compte →' }}
+    </button>
+    <p class="text-center text-[#0a2a66]">Déjà un compte ? <a routerLink="/login" class="text-emerald-600 font-semibold">Se connecter</a></p>
+  </form>
+</app-auth-shell>

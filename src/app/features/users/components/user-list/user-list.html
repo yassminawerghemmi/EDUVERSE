@@ -1,0 +1,5 @@
+<input [value]="term()" (input)="term.set($any($event.target).value)" placeholder="🔍 Filtrer par nom ou e-mail" class="border rounded-full px-4 py-2 text-sm w-full max-w-sm bg-white mb-3" />
+<div class="grid gap-3">
+  @for (u of filtered(); track u.id) { <app-user-card [user]="u" (details)="selected.emit($event)" (remove)="deleted.emit($event)" /> }
+  @empty { <app-empty-state icon="👤" title="Aucun utilisateur" /> }
+</div>

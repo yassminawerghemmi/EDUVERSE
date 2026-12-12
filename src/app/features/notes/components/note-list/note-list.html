@@ -1,0 +1,5 @@
+<div class="grid gap-3 content-start">
+  @for (n of notes(); track n.id) {
+    <app-note-item [note]="n" [topic]="topicOf(n.topicId)" (edit)="edit.emit($event)" (remove)="remove.emit($event)" (open)="open.emit($event)" />
+  } @empty { <app-empty-state icon="📝" title="Aucune note pour le moment" /> }
+</div>

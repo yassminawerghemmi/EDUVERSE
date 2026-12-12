@@ -1,0 +1,9 @@
+<div class="grid md:grid-cols-[220px_1fr] gap-5 mt-3">
+  <nav class="bg-white rounded-3xl border p-4 h-fit grid gap-1 text-sm">
+    <h2 class="text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-2">Administration</h2>
+    <a routerLink="dashboard" routerLinkActive="bg-blue-50 text-blue-700" class="px-3 py-2 rounded-xl">📊 Tableau de bord</a>
+    <a routerLink="topics" routerLinkActive="bg-blue-50 text-blue-700" class="px-3 py-2 rounded-xl">📚 Sujets</a>
+    <a routerLink="users" routerLinkActive="bg-blue-50 text-blue-700" class="px-3 py-2 rounded-xl">👥 Utilisateurs</a>
+  </nav>
+  <section><router-outlet /></section>
+</div>
