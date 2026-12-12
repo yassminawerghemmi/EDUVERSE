@@ -13,7 +13,7 @@ Comptes : **test@edu.com / 123456** (utilisateur) · **admin@edu.com / admin123*
 ## Parcours
 `/login` → `/domains` (choix du domaine) → `/explore?domain=…` (interface 3D) · `/quiz/:topicId` · `/favorites` · `/notes` · `/profile` · `/admin/**` (admin seulement) · `**` → 404.
 
-## Architecture (comme l'exemple TaskFlow)
+## Architecture 
 ```
 src/app/
 ├── app.ts / app.html / app.css / app.config.ts / app.routes.ts
